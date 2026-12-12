@@ -6,8 +6,10 @@ A small 2D game written in C with MiniLibX. It is a 42 curriculum project. You m
 
 ## Screenshots
 
-![Start of the game](images/so_long_start.png)
-![Collecting potions](images/so_long_collecting.png)
+<p>
+  <img src="images/so_long_start.png" width="49%" alt="Start of the game">
+  <img src="images/so_long_collecting.png" width="49%" alt="Collecting potions">
+</p>
 
 ## How to play
 
